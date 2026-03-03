@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<header>
+    <a href="#" class="logo">Colrde</a>
+    <nav id="nav">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">House</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <a href="#" class="search">
+        <i class="fa-solid fa-magnifying-glass"></i> Search
+    </a>
+    <span class="menu" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </span>
+</header>
+<section class="section1">
+    <div class="div_gauche">
+        <span>PRELISTING</span>
+        <h1>Find your dream home with confidence</h1>
+        <p>
+            Discover beautiful houses with modern design and peaceful environments.
+            We help you find the perfect place for your family.
+        </p>
+        <a href="#">Contact Us</a>
+    </div>
+    <div class="div_droite">
+        <img src="image/image 1.jpeg" alt="House">
+    </div>
+</section>
+<section class="section2">
+    <div class="sec2_img">
+        <img src="image/image2.jpeg" alt="">
+    </div>
+    <div class="sec2_text">
+        <span>FEATURE LISTING</span>
+        <h2>Fair transaction for your real driver</h2>
+        <p>
+            We offer trusted services with transparent processes and
+            high quality properties tailored to your needs.
+        </p>
+        <div class="icons">
+            <div><i class="fa-solid fa-circle-check"></i> Trusted Service</div>
+            <div><i class="fa-solid fa-circle-check"></i> Best Prices</div>
+            <div><i class="fa-solid fa-circle-check"></i> Secure Payment</div>
+        </div>
+        <a href="#">View Properties</a>
+    </div>
+</section>
+<section class="section3">
+    <h2>Popular Listing</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="image/image3.jpeg" alt="">
+            <h3>City old house</h3>
+            <p>Modern classic design in peaceful area.</p>
+        </div>
+
+        <div class="card">
+            <img src="image/image 4.jpeg" alt="">
+            <h3>Deluxe villa</h3>
+            <p>Luxury villa with swimming pool and garden.</p>
+        </div>
+
+        <div class="card">
+            <img src="image/image 5.jpeg" alt="">
+            <h3>Modern home</h3>
+            <p>Beautiful family house with smart design.</p>
+        </div>
+
+    </div>
+</section>
+<script>
+function toggleMenu(){
+    const nav = document.getElementById("nav");
+    nav.classList.toggle("active");
+}
+</script>
+</body>
+</html>
